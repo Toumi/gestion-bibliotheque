@@ -32,3 +32,10 @@ Merci de contribuer à ce projet ! Voici les règles à suivre.
  
 Ouvrez une issue en décrivant le comportement attendu, le comportement
 observé et les étapes pour le reproduire
+
+Tous les tests doivent passer avant toute demande de revue : `make test`.
+- Toute nouvelle fonctionnalité ou correction de bug s'accompagne d'un test.
+- La couverture ne doit pas descendre sous 80 % :
+  `make check`.
+- Les commandes du projet passent par le `Makefile` (`make` affiche l'aide) ; ne les
+  copiez pas à la main dans un autre outil, appelez les cibles.

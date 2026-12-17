@@ -31,3 +31,7 @@ Thumbs.db
 
 # Données générées par l'application
 catalogue.json
+
+# Outils d'automatisation
+.tox/
+.nox/
