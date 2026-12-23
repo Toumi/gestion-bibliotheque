@@ -33,8 +33,9 @@ help:
 venv: .venv
 
 # Fichier témoin : réinstalle seulement si requirements-dev.txt a changé
-.venv/.installed: requirements-dev.txt | .venv
-	$(BIN)/python -m pip install -r requirements-dev.txt
+# (installation « éditable » du projet et de ses dépendances de développement)
+.venv/.installed: pyproject.toml | .venv
+	$(BIN)/python -m pip install -e ".[dev]"
 	touch .venv/.installed
  
 install: .venv/.installed
