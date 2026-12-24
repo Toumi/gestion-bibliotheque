@@ -39,3 +39,8 @@ Tous les tests doivent passer avant toute demande de revue : `make test`.
   `make check`.
 - Les commandes du projet passent par le `Makefile` (`make` affiche l'aide) ; ne les
   copiez pas à la main dans un autre outil, appelez les cibles.
+  
+ - Avant de proposer une version : `make dist-check` doit réussir.
+- Le numéro de version ne se modifie qu'à un seul endroit (`bibliotheque/__init__.py`) et suit
+  le versionnement sémantique ; chaque version est marquée par un tag annoté `vX.Y.Z`.
+

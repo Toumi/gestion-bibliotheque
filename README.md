@@ -43,4 +43,24 @@ Les commandes courantes passent par `make` (`make` seul affiche l'aide) :
  
 Tester sur plusieurs versions de Python : `tox` (ou `nox`).
 
+## Installation
+ 
+Depuis un paquet construit (`make build`) :
+ 
+    pip install dist/gestion_bibliotheque-0.1.0-py3-none-any.whl
+ 
+Pour développer (installation « éditable ») :
+ 
+    pip install -e ".[dev]"
+ 
+## Utilisation
+ 
+    bibliotheque --version
+    bibliotheque ajouter 978-2-07-036822-8 "La Peste" "Albert Camus"
+    bibliotheque lister
+ 
+## Versions
+ 
+Le projet suit le versionnement sémantique. Le numéro est défini à un seul endroit,
+`bibliotheque/__init__.py`. Chaque version est marquée par un tag annoté `vX.Y.Z`.
 
